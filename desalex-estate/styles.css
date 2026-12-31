@@ -1,0 +1,131 @@
+/* DesAlex Estate & Invest — Architectural Stone & Forest Bronze */
+:root {
+  --forest: #111815;
+  --forest-2: #19221F;
+  --stone: #F2EDE4;
+  --stone-2: #E6DFD2;
+  --bronze: #C69E63;
+  --bronze-dark: #8A6533;
+  --ink: #141917;
+  --text-lt: #F2EEE6;
+  --muted-lt: #9DA8A2;
+  --muted-dk: #5D6460;
+  --line-lt: rgba(242, 238, 230, 0.14);
+  --line-dk: rgba(20, 25, 23, 0.14);
+  --container: min(100% - clamp(32px, 6vw, 120px), 1280px);
+  --ease: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; background: var(--forest); color: var(--text-lt); }
+body { font-family: 'Manrope', -apple-system, sans-serif; background: var(--forest); color: var(--text-lt); line-height: 1.55; overflow-x: hidden; -webkit-font-smoothing: antialiased; }
+img { max-width: 100%; display: block; }
+a { color: inherit; text-decoration: none; }
+button { font-family: inherit; cursor: pointer; border: none; background: none; color: inherit; }
+.container { width: var(--container); margin-inline: auto; }
+
+.header {
+  position: sticky; top: 0; z-index: 60; height: 70px; display: flex; align-items: center;
+  background: rgba(17, 24, 21, 0.86); backdrop-filter: blur(16px); border-bottom: 1px solid var(--line-lt);
+}
+.header-in { display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+.brand { display: flex; align-items: center; gap: 12px; font-family: 'Cormorant Garamond', serif; font-size: 22px; font-weight: 700; letter-spacing: 0.06em; }
+.brand-sq { width: 10px; height: 10px; background: var(--bronze); }
+.nav { display: flex; gap: 26px; font-size: 14px; color: var(--muted-lt); }
+.nav a:hover { color: var(--bronze); }
+.ver-switch { display: inline-flex; border: 1px solid var(--line-lt); border-radius: 4px; overflow: hidden; font-family: 'JetBrains Mono', monospace; font-size: 11px; }
+.ver-switch a { padding: 7px 10px; color: var(--muted-lt); }
+.ver-switch a.active { background: var(--bronze); color: var(--forest); font-weight: 700; }
+
+.kicker { font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--bronze); font-weight: 600; }
+.stone-sec .kicker { color: var(--bronze-dark); }
+.h1 { font-family: 'Cormorant Garamond', serif; font-weight: 600; font-size: clamp(42px, 5vw, 72px); line-height: 0.96; letter-spacing: -0.02em; }
+.h2 { font-family: 'Cormorant Garamond', serif; font-weight: 600; font-size: clamp(32px, 3.6vw, 52px); line-height: 1.02; letter-spacing: -0.02em; }
+.h3 { font-size: 19px; font-weight: 700; line-height: 1.25; }
+.bronze { color: var(--bronze); }
+.stone-sec .bronze { color: var(--bronze-dark); }
+
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; font-size: 14px; font-weight: 700; padding: 13px 24px; border-radius: 4px; transition: all 0.25s var(--ease); }
+.btn-bronze { background: var(--bronze); color: var(--forest); }
+.btn-bronze:hover { background: #DCB577; transform: translateY(-2px); }
+.btn-line-lt { border: 1px solid rgba(198,158,99,0.45); color: var(--text-lt); }
+.btn-line-lt:hover { border-color: var(--bronze); background: rgba(198,158,99,0.1); }
+.btn-forest { background: var(--forest); color: var(--stone); }
+.btn-forest:hover { background: #20302A; transform: translateY(-2px); }
+
+/* Hero */
+.hero {
+  padding: clamp(32px, 4.5vh, 56px) 0 clamp(48px, 6vh, 72px);
+  border-bottom: 1px solid var(--line-lt);
+  background: radial-gradient(ellipse 65% 55% at 75% 40%, rgba(198,158,99,0.12), transparent 70%);
+}
+.hero-grid { display: grid; grid-template-columns: 1.08fr 0.92fr; gap: clamp(28px, 4vw, 60px); align-items: center; }
+.hero-lead { font-size: 17px; color: #C2CCC6; margin-top: 18px; max-width: 580px; }
+.hero-cta { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 26px; }
+.hero-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 32px; padding-top: 22px; border-top: 1px solid var(--line-lt); }
+.st-val { font-family: 'Cormorant Garamond', serif; font-size: 38px; font-weight: 700; color: var(--bronze); line-height: 1; }
+.st-lbl { font-size: 13px; color: var(--muted-lt); margin-top: 5px; }
+.hero-photo { border: 1px solid rgba(198,158,99,0.32); border-radius: 8px; overflow: hidden; background: #0C110F; padding: 12px; }
+.hero-photo img { width: 100%; aspect-ratio: 4/3; object-fit: contain; border-radius: 4px; }
+.hero-photo-cap { display: flex; justify-content: space-between; padding-top: 10px; font-size: 12px; color: var(--muted-lt); }
+
+/* Sections */
+.sec { padding: clamp(64px, 7.5vw, 102px) 0; border-bottom: 1px solid var(--line-lt); }
+.stone-sec { background: var(--stone); color: var(--ink); border-bottom: 1px solid var(--line-dk); }
+.sec-head { display: flex; justify-content: space-between; align-items: flex-end; gap: 24px; margin-bottom: 36px; flex-wrap: wrap; }
+.sec-sub { max-width: 580px; font-size: 16px; margin-top: 10px; opacity: 0.8; }
+
+/* Interactive 6-Slide Invest PitchDeck Viewer */
+.deck-stage {
+  background: #0C110F; border: 1px solid rgba(198,158,99,0.32); border-radius: 10px; padding: 16px;
+}
+.deck-screen { position: relative; width: 100%; aspect-ratio: 16/9; background: #090D0B; border-radius: 6px; overflow: hidden; }
+.deck-screen img { width: 100%; height: 100%; object-fit: contain; }
+.deck-controls { display: flex; justify-content: space-between; align-items: center; margin-top: 14px; gap: 14px; flex-wrap: wrap; }
+.deck-thumbs { display: grid; grid-template-columns: repeat(6, 1fr); gap: 10px; margin-top: 14px; }
+.d-thumb { border: 2px solid transparent; border-radius: 4px; overflow: hidden; opacity: 0.62; transition: all 0.2s; cursor: pointer; background: #0B0F0D; }
+.d-thumb img { width: 100%; aspect-ratio: 16/9; object-fit: contain; }
+.d-thumb.active, .d-thumb:hover { opacity: 1; border-color: var(--bronze); }
+
+/* Gallery */
+.grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+.grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 22px; }
+.ecard { border: 1px solid var(--line-dk); background: #FAF7F1; border-radius: 8px; overflow: hidden; transition: transform 0.25s var(--ease); }
+.ecard:hover { transform: translateY(-3px); }
+.ecard-img { aspect-ratio: 16/10; background: #121816; overflow: hidden; }
+.ecard-img img { width: 100%; height: 100%; object-fit: contain; }
+.ecard-body { padding: 20px 22px; }
+
+/* ROI Calc for Developer */
+.dev-calc {
+  background: var(--forest-2); border: 1px solid rgba(198,158,99,0.28); border-radius: 10px;
+  padding: clamp(28px, 4vw, 46px); display: grid; grid-template-columns: 1fr 1fr; gap: 36px; align-items: center;
+}
+.dev-calc input[type="range"] { width: 100%; accent-color: var(--bronze); cursor: pointer; }
+.calc-res { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.ctile { background: rgba(255,255,255,0.04); border: 1px solid var(--line-lt); border-radius: 8px; padding: 22px; }
+.ctile.hi { grid-column: span 2; border-color: var(--bronze); background: rgba(198,158,99,0.12); }
+.cval { font-family: 'Cormorant Garamond', serif; font-size: 46px; font-weight: 700; color: var(--bronze); line-height: 1; }
+
+/* Tariffs */
+.tcard { background: #FAF7F1; border: 1px solid var(--line-dk); border-radius: 8px; padding: 30px; display: flex; flex-direction: column; justify-content: space-between; }
+.tcard.featured { background: var(--forest); color: var(--text-lt); border-color: var(--bronze); }
+.tprice { font-family: 'Cormorant Garamond', serif; font-size: 46px; font-weight: 700; line-height: 1; margin: 14px 0 6px; }
+.tcard.featured .tprice { color: var(--bronze); }
+.tlist { list-style: none; margin: 20px 0 26px; display: flex; flex-direction: column; gap: 10px; font-size: 14px; }
+.tlist li { padding-left: 16px; position: relative; }
+.tlist li::before { content: "—"; position: absolute; left: 0; color: var(--bronze-dark); font-weight: 700; }
+.tcard.featured .tlist li::before { color: var(--bronze); }
+
+footer { padding: 36px 0; font-size: 13px; color: var(--muted-lt); }
+.foot-in { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px; }
+
+@media print {
+  .header, .no-print { display: none !important; }
+  body { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+}
+@media (max-width: 980px) {
+  .hero-grid, .dev-calc, .grid-3, .grid-2 { grid-template-columns: 1fr; }
+  .deck-thumbs { grid-template-columns: repeat(3, 1fr); }
+  .nav { display: none; }
+}
