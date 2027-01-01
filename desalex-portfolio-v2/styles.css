@@ -360,12 +360,20 @@ footer { padding: 32px 0; font-size: 13px; color: var(--muted); }
 }
 .m-btn:hover { background: var(--btn-bg); color: var(--btn-fg); border-color: var(--btn-bg); }
 
+.modal-progress {
+  height: 3px; width: 100%; background: var(--surface-2); position: relative; overflow: hidden; display: none;
+}
+.modal-progress.active { display: block; }
+.modal-progress-bar {
+  height: 100%; width: 0%; background: var(--ink); transition: width 0.1s linear;
+}
 .modal-stage {
   flex: 1; min-height: 0;
   overflow-y: auto;
   background: var(--surface);
   display: flex; align-items: flex-start; justify-content: center;
   padding: 24px;
+  scroll-behavior: smooth;
 }
 .modal-stage img, .modal-stage video {
   max-width: 100%;
@@ -375,9 +383,35 @@ footer { padding: 32px 0; font-size: 13px; color: var(--muted); }
   border-radius: 10px;
   box-shadow: var(--shadow);
 }
-.modal-stage.web-mode img {
-  max-height: none;
-  width: min(100%, 1040px);
+.modal-stage.web-scroll-mode {
+  padding: 24px 20px 48px;
+}
+.web-scroll-feed {
+  width: min(100%, 1080px);
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: var(--shadow);
+  background: #0D0E12;
+}
+.web-scroll-block {
+  width: 100%;
+  max-height: none !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  display: block;
+  opacity: 0;
+  transform: translateY(22px);
+  transition: opacity 0.55s cubic-bezier(0.16, 1, 0.3, 1), transform 0.55s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.web-scroll-block.in-view {
+  opacity: 1;
+  transform: translateY(0);
+}
+.scroll-hint {
+  font-size: 13px; color: var(--muted); font-weight: 500;
 }
 .modal-bottom {
   padding: 14px 24px;

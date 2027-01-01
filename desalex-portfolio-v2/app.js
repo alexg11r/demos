@@ -1,4 +1,3 @@
-
 // 1) Hero Live MP4 Switcher
 const heroVideo = document.getElementById('hero-video');
 document.querySelectorAll('.stage-tab').forEach(btn => {
@@ -22,50 +21,48 @@ document.querySelectorAll('.wb-tab').forEach(btn => {
   });
 });
 
-// 3) Unified Multi-Screen Case Modal & WB Slide Gallery
-const WEB_CASES = {
+// 3) Full-Page Vertical Scroll Web Cases (mouse-wheel scroll + reveal blocks!)
+const WEB_SCROLL_CASES = {
   prichal: {
     title: 'ЖК «Причал» — сайт жилого комплекса',
     sub: 'Недвижимость · Подбор квартир, шахматка, планировки, ипотека и CRM',
-    mode: 'web',
-    items: [
-      { label: 'Главная', src: 'assets/web-screens/prichal/01_hero.jpg', cap: 'Первый экран: быстрый подбор квартиры и ключевое позиционирование ЖК' },
-      { label: 'Шахматка', src: 'assets/web-screens/prichal/02_chess.jpg', cap: 'Интерактивная шахматка корпусов и статусов доступных квартир' },
-      { label: 'Планировки', src: 'assets/web-screens/prichal/03_plans.jpg', cap: 'Каталог планировок с метражом, этажностью и стоимостью' },
-      { label: 'Ипотека', src: 'assets/web-screens/prichal/04_mortgage.jpg', cap: 'Ипотечный калькулятор с расчётом ежемесячного платежа' },
-      { label: 'Заявка в CRM', src: 'assets/web-screens/prichal/05_crm.jpg', cap: 'Запись на просмотр и передача лидов в отдел продаж' }
+    blocks: [
+      'assets/web-scroll/prichal/block_01.jpg',
+      'assets/web-scroll/prichal/block_02.jpg',
+      'assets/web-scroll/prichal/block_03.jpg',
+      'assets/web-scroll/prichal/block_04.jpg',
+      'assets/web-scroll/prichal/block_05.jpg',
+      'assets/web-scroll/prichal/block_06.jpg'
     ]
   },
   blackline: {
     title: 'BLACKLINE Detailing — посадочный сайт под Яндекс.Директ',
     sub: 'Автодетейлинг · Средний чек 80 000+ ₽ · Конверсия с мобильного трафика',
-    mode: 'web',
-    items: [
-      { label: 'Главная', src: 'assets/web-screens/blackline/01_hero.jpg', cap: 'Первый экран с акцентом на оклейку полиуретановой плёнкой и расчёт цены' },
-      { label: 'Зоны оклейки', src: 'assets/web-screens/blackline/02_zones.jpg', cap: 'Наглядная схема защищаемых элементов кузова' },
-      { label: 'Сравнение пакетов', src: 'assets/web-screens/blackline/03_compare.jpg', cap: 'Прозрачное сравнение тарифов для быстрого выбора услуги' }
+    blocks: [
+      'assets/web-scroll/blackline/block_01.jpg',
+      'assets/web-scroll/blackline/block_02.jpg',
+      'assets/web-scroll/blackline/block_03.jpg',
+      'assets/web-scroll/blackline/block_04.jpg'
     ]
   },
   kampus: {
     title: 'Кампус EdTech — образовательная платформа и UI-Kit',
     sub: 'EdTech / SaaS · Модульная сетка, онбординг по ролям и адаптив',
-    mode: 'web',
-    items: [
-      { label: 'Главная', src: 'assets/web-screens/kampus/01_hero.jpg', cap: 'Продуктовый Hero-экран образовательной платформы' },
-      { label: 'UI-Kit', src: 'assets/web-screens/kampus/02_uikit.jpg', cap: 'Дизайн-система: типографика, палитра, кнопки и компоненты' },
-      { label: 'Курсы', src: 'assets/web-screens/kampus/03_carousel.jpg', cap: 'Витрина программ и карточек направлений обучения' },
-      { label: 'Онбординг', src: 'assets/web-screens/kampus/04_roles.jpg', cap: 'Ролевые сценарии для студентов и преподавателей' },
-      { label: 'FAQ и доверие', src: 'assets/web-screens/kampus/05_faq.jpg', cap: 'Ответы на вопросы и снятие возражений перед оплатой' },
-      { label: 'Мобильная версия', src: 'assets/web-screens/kampus/06_mobile.jpg', cap: 'Адаптивные экраны под смартфоны' }
+    blocks: [
+      'assets/web-scroll/kampus/block_01.jpg',
+      'assets/web-scroll/kampus/block_02.jpg',
+      'assets/web-scroll/kampus/block_03.jpg'
     ]
   },
   studio: {
     title: 'Корпоративный сайт дизайн-студии',
-    sub: 'Digital B2B · Швейцарская сетка и подача кейсов на высокий чек',
-    mode: 'web',
-    items: [
-      { label: 'Главная', src: 'assets/web-screens/studio/01_hero.jpg', cap: 'Главный экран с чистой типографикой и акцентом на экспертизу' },
-      { label: 'Кейсы', src: 'assets/web-screens/studio/02_cases.jpg', cap: 'Витрина проектов с крупной сеткой и быстрой навигацией' }
+    sub: 'Digital B2B · Витрина услуг и кейсов на высокий чек',
+    blocks: [
+      'assets/web-scroll/studio/block_01.jpg',
+      'assets/web-scroll/studio/block_02.jpg',
+      'assets/web-scroll/studio/block_03.jpg',
+      'assets/web-scroll/studio/block_04.jpg',
+      'assets/web-scroll/studio/block_05.jpg'
     ]
   }
 };
@@ -80,9 +77,62 @@ const mThumbs = document.getElementById('m-thumbs');
 const mPrev = document.getElementById('m-prev');
 const mNext = document.getElementById('m-next');
 const mClose = document.getElementById('m-close');
+const mScrollHint = document.getElementById('m-scroll-hint');
+const mProgress = document.getElementById('m-progress');
+const mProgressBar = document.getElementById('m-progress-bar');
+const mBottom = document.querySelector('.modal-bottom');
 
 let currentGallery = null;
 let currentIdx = 0;
+let scrollObs = null;
+
+function updateScrollProgress() {
+  const max = mStage.scrollHeight - mStage.clientHeight;
+  const pct = max > 0 ? Math.min(100, Math.max(0, (mStage.scrollTop / max) * 100)) : 100;
+  mProgressBar.style.width = pct.toFixed(1) + '%';
+}
+
+function openWebScrollCase(caseData) {
+  currentGallery = null;
+  mTitle.textContent = caseData.title;
+  mSub.textContent = caseData.sub;
+  mPrev.style.display = 'none';
+  mNext.style.display = 'none';
+  mCounter.style.display = 'none';
+  mScrollHint.style.display = 'inline';
+  mProgress.classList.add('active');
+  mProgressBar.style.width = '0%';
+  mBottom.style.display = 'none';
+
+  mStage.className = 'modal-stage web-scroll-mode';
+  mStage.innerHTML = `<div class="web-scroll-feed">${
+    caseData.blocks.map((src, i) =>
+      `<img class="web-scroll-block ${i === 0 ? 'in-view' : ''}" src="${src}" alt="${caseData.title} — блок ${i + 1}" loading="${i < 2 ? 'eager' : 'lazy'}">`
+    ).join('')
+  }</div>`;
+  mStage.scrollTop = 0;
+
+  if (scrollObs) scrollObs.disconnect();
+  scrollObs = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('in-view');
+        scrollObs.unobserve(entry.target);
+      }
+    });
+  }, { root: mStage, rootMargin: '0px 0px -60px 0px', threshold: 0.04 });
+
+  mStage.querySelectorAll('.web-scroll-block').forEach((el, idx) => {
+    if (idx > 0) scrollObs.observe(el);
+  });
+
+  modal.classList.add('open');
+  document.body.style.overflow = 'hidden';
+}
+
+mStage.addEventListener('scroll', () => {
+  if (mProgress.classList.contains('active')) updateScrollProgress();
+});
 
 function renderModalItem() {
   if (!currentGallery) return;
@@ -91,14 +141,23 @@ function renderModalItem() {
   mSub.textContent = currentGallery.sub;
   mCap.textContent = item.cap || item.label;
   mCounter.textContent = `${currentIdx + 1} / ${currentGallery.items.length}`;
-  mStage.className = 'modal-stage' + (currentGallery.mode === 'web' ? ' web-mode' : '');
+
+  const single = currentGallery.items.length <= 1;
+  mPrev.style.display = single ? 'none' : 'flex';
+  mNext.style.display = single ? 'none' : 'flex';
+  mCounter.style.display = single ? 'none' : 'inline';
+  mScrollHint.style.display = 'none';
+  mProgress.classList.remove('active');
+  mBottom.style.display = 'flex';
+
+  mStage.className = 'modal-stage';
   if (item.type === 'video') {
     mStage.innerHTML = `<video src="${item.src}" poster="${item.poster || ''}" controls autoplay loop muted playsinline></video>`;
   } else {
     mStage.innerHTML = `<img src="${item.src}" alt="${item.label}">`;
   }
   mStage.scrollTop = 0;
-  mThumbs.innerHTML = currentGallery.items.map((it, idx) =>
+  mThumbs.innerHTML = single ? '' : currentGallery.items.map((it, idx) =>
     `<button class="m-thumb ${idx === currentIdx ? 'active' : ''}" data-i="${idx}">${it.label}</button>`
   ).join('');
   mThumbs.querySelectorAll('.m-thumb').forEach(b => {
@@ -120,6 +179,7 @@ function openGallery(gallery, startIdx = 0) {
 function closeModal() {
   modal.classList.remove('open');
   mStage.innerHTML = '';
+  if (scrollObs) scrollObs.disconnect();
   document.body.style.overflow = '';
 }
 
@@ -138,19 +198,19 @@ modal.addEventListener('click', e => { if (e.target === modal) closeModal(); });
 document.addEventListener('keydown', e => {
   if (!modal.classList.contains('open')) return;
   if (e.key === 'Escape') closeModal();
-  if (e.key === 'ArrowLeft') mPrev.click();
-  if (e.key === 'ArrowRight') mNext.click();
+  if (currentGallery && e.key === 'ArrowLeft') mPrev.click();
+  if (currentGallery && e.key === 'ArrowRight') mNext.click();
 });
 
-// Bind Web Cards
+// Bind Web Cards -> Vertical Full-Page Live Scroll!
 document.querySelectorAll('.web-card').forEach(card => {
   card.addEventListener('click', () => {
     const key = card.dataset.web;
-    if (WEB_CASES[key]) openGallery(WEB_CASES[key], 0);
+    if (WEB_SCROLL_CASES[key]) openWebScrollCase(WEB_SCROLL_CASES[key]);
   });
 });
 
-// Bind WB Slide Cards (clicking any slide opens whole case funnel with arrows!)
+// Bind WB Slide Cards
 document.querySelectorAll('.wb-panel').forEach(panel => {
   const title = panel.querySelector('.wb-title').textContent;
   const sub = panel.dataset.sub || 'Серия слайдов Wildberries / Ozon';
@@ -161,16 +221,15 @@ document.querySelectorAll('.wb-panel').forEach(panel => {
     cap: c.dataset.cap || ''
   }));
   cards.forEach((c, idx) => {
-    c.addEventListener('click', () => openGallery({ title, sub, mode: 'wb', items }, idx));
+    c.addEventListener('click', () => openGallery({ title, sub, items }, idx));
   });
   const vidBtn = panel.querySelector('.open-mp4');
   if (vidBtn) {
     vidBtn.addEventListener('click', () => {
       openGallery({
-        title: title + ' — видеообложка MP4',
-        sub: 'Формат 900×1200 · 30 fps · для карточек Wildberries и Ozon',
-        mode: 'wb',
-        items: [{ type: 'video', label: 'MP4 3:4', src: vidBtn.dataset.video, poster: vidBtn.dataset.poster, cap: 'Живая видеообложка 900×1200' }]
+        title: title + ' — живая обложка MP4',
+        sub: 'Формат 900×1200 · 25 fps · Motion-графика под Wildberries и Ozon',
+        items: [{ type: 'video', label: 'MP4 3:4', src: vidBtn.dataset.video, poster: vidBtn.dataset.poster, cap: 'Живая обложка 900×1200 с кинетической графикой' }]
       }, 0);
     });
   }
