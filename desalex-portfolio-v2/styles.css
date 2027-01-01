@@ -111,7 +111,17 @@ button { font-family: inherit; cursor: pointer; border: none; background: none; 
   padding: 14px;
   border-radius: 6px;
 }
-.ba-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; }
+.ba-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; gap: 8px; }
+.ba-legend {
+  display: flex; justify-content: space-between; align-items: center; gap: 8px;
+  margin-bottom: 10px; width: min(100%, 375px); margin-inline: auto;
+}
+.ba-tag {
+  font-family: 'JetBrains Mono', monospace; font-size: 11px; font-weight: 700;
+  padding: 5px 10px; border-radius: 3px; letter-spacing: 0.08em;
+}
+.ba-tag.before { background: var(--bg-2); color: var(--ink-2); border: 1px solid var(--line-strong); }
+.ba-tag.after { background: var(--accent); color: #fff; }
 .ba-wrap {
   position: relative;
   width: min(100%, 375px);
@@ -183,6 +193,9 @@ button { font-family: inherit; cursor: pointer; border: none; background: none; 
 .proof-card .pc-cap { padding: 8px 12px; font-size: 12px; display: flex; justify-content: space-between; font-weight: 600; }
 
 .grid-8 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+.grid-6 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.grid-5 { display: grid; grid-template-columns: repeat(5, 1fr); gap: 14px; }
+.grid-4-sl { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
 .sl-item { border: 1px solid var(--line); background: var(--surface); border-radius: 4px; overflow: hidden; cursor: pointer; transition: transform 0.25s var(--ease), border-color 0.25s; }
 .sl-item:hover { transform: translateY(-4px); border-color: var(--accent); }
 .sl-item img { width: 100%; aspect-ratio: 3/4; object-fit: contain; background: var(--bg-2); }
@@ -238,7 +251,7 @@ footer { padding: 34px 0; font-size: 13px; color: var(--muted); }
 
 @media (max-width: 1020px) {
   .hero-grid, .case-bar, .roi-box { grid-template-columns: 1fr; }
-  .tabs, .grid-8 { grid-template-columns: repeat(2, 1fr); }
+  .tabs, .grid-8, .grid-6, .grid-5, .grid-4-sl { grid-template-columns: repeat(2, 1fr); }
   .grid-3 { grid-template-columns: repeat(2, 1fr); }
   .nav { display: none; }
 }
