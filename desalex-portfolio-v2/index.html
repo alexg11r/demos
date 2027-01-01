@@ -3,27 +3,29 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>DesAlex v2 — Галерейное портфолио, ДО/ПОСЛЕ и ROI-калькулятор (WB/Ozon, Web, White-Label)</title>
+  <title>DesAlex — Карточки WB/Ozon и веб-дизайн</title>
+  <meta name="description" content="Портфолио Александра Гранаткина (DesAlex): студийные карточки товаров для Wildberries и Ozon с MP4-видеообложками, многоэкранные сайты под трафик и White-Label для агентств.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=JetBrains+Mono:wght@400;600;700&family=Onest:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
 <header class="topbar">
   <div class="container topbar-inner">
-    <a href="index.html" class="logo"><span class="logo-mark"></span><span>DESALEX · V2 EDITORIAL</span></a>
+    <a href="index.html" class="brand">
+      <span>DesAlex</span>
+      <span class="brand-sub">Александр Гранаткин</span>
+    </a>
     <nav class="nav">
-      <a href="#funnels">4 кейса WB (20 слайдов)</a>
-      <a href="#roi">ROI-калькулятор</a>
-      <a href="#web">Веб и графика</a>
-      <a href="#kp">КП и тарифы</a>
+      <a href="#wb">Карточки WB/Ozon</a>
+      <a href="#web">Сайты</a>
+      <a href="#formats">Форматы и цены</a>
+      <a href="#contacts">Контакты</a>
     </nav>
-    <div class="ver-switch" title="Переключение версий портфолио">
-      <a href="../desalex-portfolio/">V1 DARK</a>
-      <a href="index.html" class="active">V2 SWISS</a>
-      <a href="../desalex-estate/">ESTATE</a>
+    <div class="ver-switch" aria-label="Выбор темы и направления">
+      <a href="index.html" class="active">Светлая</a><a href="../desalex-portfolio/">Тёмная</a><a href="../desalex-estate/">Estate</a>
     </div>
   </div>
 </header>
@@ -31,274 +33,276 @@
 <section class="hero">
   <div class="container hero-grid">
     <div>
-      <div class="mono red">АЛЕКСАНДР ГРАНАТКИН · ВЕРСИЯ 2.0 · SWISS EDITORIAL</div>
-      <h1 class="h1" style="margin-top:12px;">Дизайн, который <em>снимает</em> слив рекламного бюджета</h1>
-      <p class="hero-lead">Потяните ползунок справа — так выглядит разница между обычной карточкой с WB и студийным full-bleed продакшном. 4 флагманских кейса (20 полнокадровых слайдов + 4 MP4-обложки), сайты под трафик и White-Label для агентств.</p>
+      <h1 class="h1">Карточки WB/Ozon и сайты, которые продают</h1>
+      <p class="hero-lead">Делаю студийную графику для маркетплейсов с живыми MP4-обложками, посадочные сайты под трафик и White-Label продакшн для агентств. Без шаблонных рамок и лишней воды.</p>
       <div class="hero-actions">
-        <a href="#funnels" class="btn btn-ink">Смотреть 4 кейса (20 слайдов)</a>
-        <a href="#roi" class="btn btn-accent">Посчитать окупаемость</a>
-        <a href="../desalex-portfolio/kp-agency.html" class="btn btn-line">White-Label прайс</a>
+        <a href="#wb" class="btn btn-primary">Смотреть кейсы</a>
+        <a href="#contacts" class="btn btn-outline">Обсудить проект</a>
       </div>
       <div class="hero-facts">
-        <div><div class="fact-num">20</div><div class="fact-lbl">Full-bleed 3:4 слайдов без рамок и шаблонов</div></div>
-        <div><div class="fact-num">4 MP4</div><div class="fact-lbl">Живые видеообложки + чистые PSD</div></div>
-        <div><div class="fact-num">50 000 ₽</div><div class="fact-lbl">Абонентка заменяет штат за 90к+</div></div>
+        <div>
+          <div class="fact-val">24–48 ч</div>
+          <div class="fact-lbl">Запуск полной серии слайдов и MP4</div>
+        </div>
+        <div>
+          <div class="fact-val">4 ниши</div>
+          <div class="fact-lbl">БАДы, техника, бьюти и подарки</div>
+        </div>
+        <div>
+          <div class="fact-val">НПД / СБП</div>
+          <div class="fact-lbl">Официальные чеки и исходники PSD</div>
+        </div>
       </div>
     </div>
 
-    <div class="ba-box">
-      <div class="ba-head">
-        <span class="mono">ИНТЕРАКТИВНОЕ СРАВНЕНИЕ · ПОТЯНИТЕ ПОЛЗУНОК</span>
-        <span class="mono red">CTR TEST</span>
+    <div class="hero-stage">
+      <div class="stage-card">
+        <video id="hero-video" src="assets/video/nordic-lab_cover.mp4" poster="assets/wb/nordic-lab/slide_01_cover.jpg" autoplay loop muted playsinline></video>
       </div>
-      <div class="ba-legend">
-        <span class="ba-tag before">← ДО · ОБЫЧНАЯ WB</span>
-        <span class="ba-tag after">ПОСЛЕ · DESALEX →</span>
-      </div>
-      <div class="ba-wrap" id="ba-wrap">
-        <img src="assets/wb/kronos-anc90/slide_01_cover.jpg" alt="После DesAlex Studio">
-        <div class="ba-before" id="ba-before">
-          <img id="ba-before-img" src="assets/kronos_before_real.jpg" alt="До — обычная слабая карточка WB">
-        </div>
-        <div class="ba-handle" id="ba-handle">⇄</div>
-        <input class="ba-range" id="ba-range" type="range" min="8" max="92" value="44" aria-label="Сравнение ДО и ПОСЛЕ">
-      </div>
-      <div class="ba-foot">
-        <span>Слева: фото в рамке и перекрытие бейджем WB</span>
-        <strong>Справа: full-bleed 3:4 · PASS</strong>
+      <div class="stage-tabs">
+        <button class="stage-tab active" data-video="assets/video/nordic-lab_cover.mp4" data-poster="assets/wb/nordic-lab/slide_01_cover.jpg">Nordic Lab</button>
+        <button class="stage-tab" data-video="assets/video/kronos-anc90_cover.mp4" data-poster="assets/wb/kronos-anc90/slide_01_cover.jpg">Kronos ANC</button>
+        <button class="stage-tab" data-video="assets/video/noir-botanica_cover.mp4" data-poster="assets/wb/noir-botanica/slide_01_cover.jpg">Noir Botanica</button>
+        <button class="stage-tab" data-video="assets/video/bark-cedar_cover.mp4" data-poster="assets/wb/bark-cedar/slide_01_cover.jpg">Bark &amp; Cedar</button>
       </div>
     </div>
   </div>
 </section>
 
-<!-- 4 STUDIO FULL-BLEED WB/OZON FUNNELS (20 SLIDES + 4 MP4) -->
-<section class="section" id="funnels">
+<!-- SECTION 1: WB / OZON CASES -->
+<section class="section" id="wb">
   <div class="container">
     <div class="sec-head">
       <div>
-        <div class="mono red">01 · КОЛЛЕКЦИЯ МАРКЕТПЛЕЙСОВ · 4 НИШИ · СТУДИЙНЫЙ FULL-BLEED 3:4</div>
-        <h2 class="h2" style="margin-top:8px;">Четыре разные системы — ноль шаблонных рамок</h2>
-        <p class="sec-sub">Нутрицевтика, электроника, люксовая косметика и подарочный крафт. Каждый слайд — отдельная фотосцена 3:4 с проверкой зон WB и боевой выдачи. Кликните на любой кадр для просмотра в 100% качестве.</p>
+        <h2 class="h2">Карточки Wildberries и Ozon</h2>
+        <p class="sec-sub">Четыре разных визуальных языка под четыре категории товаров. Нажмите на любой слайд, чтобы открыть и пролистать серию в полном размере.</p>
       </div>
+      <a href="../desalex-portfolio/kp-wb.html" class="btn btn-outline btn-sm">КП для селлеров</a>
     </div>
 
-    <div class="tabs">
-      <button class="tab-btn active" data-case="nordic"><span class="t-title">01. NORDIC LAB — Омега-3</span><span class="t-sub">Nordic Clinical · 6 full-bleed · Контраст 219</span></button>
-      <button class="tab-btn" data-case="kronos"><span class="t-title">02. KRONOS ANC-90 — Гаджеты</span><span class="t-sub">Obsidian 3D Luxury · 4 full-bleed · PASS</span></button>
-      <button class="tab-btn" data-case="noir"><span class="t-title">03. NOIR BOTANICA — Косметика</span><span class="t-sub">High-Fashion Editorial · 5 full-bleed · Δ102</span></button>
-      <button class="tab-btn" data-case="bark"><span class="t-title">04. BARK &amp; CEDAR — Подарок</span><span class="t-sub">Warm Tactile Craft · 5 full-bleed · Δ111</span></button>
+    <div class="wb-tabs">
+      <button class="wb-tab active" data-case="nordic">
+        <span class="wb-tab-t">Nordic Lab</span>
+        <span class="wb-tab-s">БАДы · Омега-3 Ultra · 6 слайдов</span>
+      </button>
+      <button class="wb-tab" data-case="kronos">
+        <span class="wb-tab-t">Kronos ANC-90</span>
+        <span class="wb-tab-s">Электроника · Наушники · 4 слайда</span>
+      </button>
+      <button class="wb-tab" data-case="noir">
+        <span class="wb-tab-t">Noir Botanica</span>
+        <span class="wb-tab-s">Косметика · Сыворотка · 5 слайдов</span>
+      </button>
+      <button class="wb-tab" data-case="bark">
+        <span class="wb-tab-t">Bark &amp; Cedar</span>
+        <span class="wb-tab-s">Подарочный бокс 4 в 1 · 5 слайдов</span>
+      </button>
     </div>
 
-    <!-- PANEL 1: NORDIC LAB -->
-    <div class="panel active" id="case-nordic">
-      <div class="case-bar">
-        <div class="vid-box"><video src="assets/wb/nordic-lab/nordic-lab_cover.mp4" poster="assets/wb/nordic-lab/slide_01_cover.jpg" autoplay loop muted playsinline></video></div>
+    <!-- NORDIC LAB -->
+    <div class="wb-panel active" id="case-nordic" data-sub="БАДы · Омега-3 Ultra 2000 мг (форма rTG) · 6 студийных сцен">
+      <div class="wb-header">
         <div>
-          <div class="mono red">НУТРИЦЕВТИКА И БАДЫ · ONEST + IBM PLEX MONO · 6 СТУДИЙНЫХ СЦЕН</div>
-          <h3 class="h2" style="font-size:34px;margin-top:6px;">NORDIC LAB — Омега-3 Ultra 2000 мг (форма rTG)</h3>
-          <p style="color:var(--ink-2);margin-top:10px;font-size:15px;">Фармацевтическая чистота скандинавской лаборатории: крупный кобальтовый флакон и золотые капсулы на обложке, живой редакционный портрет, макро чашки Петри с тонкими 1px выносками, подводное сырьё с glass-колонкой, защита UV-стекла и утренний ритуал приёма.</p>
-          <div class="pills">
-            <span class="pill ok">WB Safe Zones: PASS (0% коллизий)</span>
-            <span class="pill ok">Battle Feed: PASS (Контраст 219 vs 182)</span>
-            <span class="pill">MP4 900×1200</span>
-            <span class="pill">6 full-bleed сцен</span>
-          </div>
-          <div class="proof-pair">
-            <div class="proof-card" data-lb="assets/wb/nordic-lab/qa_battle_wb.jpg" data-cap="NORDIC LAB в реальной выдаче WB рядом с 7 конкурентами + Saliency (Контраст 219)"><img src="assets/wb/nordic-lab/qa_battle_wb.jpg" alt="Battle"><div class="pc-cap"><span>Тест выдачи WB + Saliency</span><span class="mono red">OPEN</span></div></div>
-            <div class="proof-card" data-lb="assets/wb/nordic-lab/showcase_3d.jpg" data-cap="3D-витрина NORDIC LAB"><img src="assets/wb/nordic-lab/showcase_3d.jpg" alt="3D"><div class="pc-cap"><span>3D-витрина кейса</span><span class="mono red">OPEN</span></div></div>
-          </div>
+          <h3 class="wb-title">Nordic Lab — Омега-3 Ultra 2000 мг</h3>
+          <p class="wb-desc">Скандинавская аптечная подача: крупный кобальтовый флакон, портретный лайфстайл, макро чашки Петри с выносками к капсулам, подводное сырьё, защита UV-стекла и схема курса.</p>
         </div>
+        <button class="btn btn-outline btn-sm open-mp4" data-video="assets/video/nordic-lab_cover.mp4" data-poster="assets/wb/nordic-lab/slide_01_cover.jpg">Смотреть MP4-обложку</button>
       </div>
-      <div class="grid-6">
-        <div class="sl-item" data-lb="assets/wb/nordic-lab/slide_01_cover.jpg" data-cap="01 — Обложка CTR: 2000 мг, 1000 ЭПК / 700 ДГК, печати IFOS 5★ и rTG +70%"><img src="assets/wb/nordic-lab/slide_01_cover.jpg" alt="1"><div class="sl-cap"><strong>01</strong><span>Обложка CTR</span></div></div>
-        <div class="sl-item" data-lb="assets/wb/nordic-lab/slide_02_lifestyle.jpg" data-cap="02 — Редакционный лайфстайл: сияние кожи, фокус, сердце и суставы"><img src="assets/wb/nordic-lab/slide_02_lifestyle.jpg" alt="2"><div class="sl-cap"><strong>02</strong><span>Эффект и сияние</span></div></div>
-        <div class="sl-item" data-lb="assets/wb/nordic-lab/slide_03_petri_purity.jpg" data-cap="03 — Макро чашки Петри + 1px выноски к капсулам rTG и TOTOX <5"><img src="assets/wb/nordic-lab/slide_03_petri_purity.jpg" alt="3"><div class="sl-cap"><strong>03</strong><span>Форма rTG</span></div></div>
-        <div class="sl-item" data-lb="assets/wb/nordic-lab/slide_04_marine_origin.jpg" data-cap="04 — Дикий вылов Исландии: подводное макро + матовая glass-колонка"><img src="assets/wb/nordic-lab/slide_04_marine_origin.jpg" alt="4"><div class="sl-cap"><strong>04</strong><span>Дикий вылов</span></div></div>
-        <div class="sl-item" data-lb="assets/wb/nordic-lab/slide_05_cobalt_uv.jpg" data-cap="05 — Кобальтовое UV-стекло с конденсатом, GMP, СГР, Честный ЗНАК"><img src="assets/wb/nordic-lab/slide_05_cobalt_uv.jpg" alt="5"><div class="sl-cap"><strong>05</strong><span>Стекло UV</span></div></div>
-        <div class="sl-item" data-lb="assets/wb/nordic-lab/slide_06_morning_ritual.jpg" data-cap="06 — Утренний ритуал: всего 2 капсулы на 45 дней курса"><img src="assets/wb/nordic-lab/slide_06_morning_ritual.jpg" alt="6"><div class="sl-cap"><strong>06</strong><span>Курс 45 дн</span></div></div>
+      <div class="slides-grid-6">
+        <div class="slide-card" data-label="01 Обложка" data-src="assets/wb/nordic-lab/slide_01_cover.jpg" data-cap="Обложка: дозировка 2000 мг, 1000 ЭПК / 700 ДГК, печати IFOS 5★ и rTG +70%"><img src="assets/wb/nordic-lab/slide_01_cover.jpg" alt="Nordic Lab 1"><div class="slide-meta"><span>01</span><span>Обложка</span></div></div>
+        <div class="slide-card" data-label="02 Эффект" data-src="assets/wb/nordic-lab/slide_02_lifestyle.jpg" data-cap="Редакционный лайфстайл: сияние кожи, фокус, защита сердца и суставов"><img src="assets/wb/nordic-lab/slide_02_lifestyle.jpg" alt="Nordic Lab 2"><div class="slide-meta"><span>02</span><span>Эффект и сияние</span></div></div>
+        <div class="slide-card" data-label="03 Форма rTG" data-src="assets/wb/nordic-lab/slide_03_petri_purity.jpg" data-cap="Макро чашки Петри: 1px выноски к капсулам, очистка и индекс свежести TOTOX <5"><img src="assets/wb/nordic-lab/slide_03_petri_purity.jpg" alt="Nordic Lab 3"><div class="slide-meta"><span>03</span><span>Форма rTG</span></div></div>
+        <div class="slide-card" data-label="04 Сырьё" data-src="assets/wb/nordic-lab/slide_04_marine_origin.jpg" data-cap="Дикий вылов Исландии: подводное макро и матовая текстовая колонка"><img src="assets/wb/nordic-lab/slide_04_marine_origin.jpg" alt="Nordic Lab 4"><div class="slide-meta"><span>04</span><span>Дикий вылов</span></div></div>
+        <div class="slide-card" data-label="05 Стекло UV" data-src="assets/wb/nordic-lab/slide_05_cobalt_uv.jpg" data-cap="Кобальтовое стекло UV, защита от окисления, GMP и Честный ЗНАК"><img src="assets/wb/nordic-lab/slide_05_cobalt_uv.jpg" alt="Nordic Lab 5"><div class="slide-meta"><span>05</span><span>Стекло UV</span></div></div>
+        <div class="slide-card" data-label="06 Курс" data-src="assets/wb/nordic-lab/slide_06_morning_ritual.jpg" data-cap="Утренний ритуал: всего 2 капсулы в день на 45 дней курса"><img src="assets/wb/nordic-lab/slide_06_morning_ritual.jpg" alt="Nordic Lab 6"><div class="slide-meta"><span>06</span><span>Курс 45 дней</span></div></div>
       </div>
     </div>
 
-    <!-- PANEL 2: KRONOS -->
-    <div class="panel" id="case-kronos">
-      <div class="case-bar">
-        <div class="vid-box"><video src="assets/video/kronos-anc90_cover.mp4" poster="assets/wb/kronos-anc90/slide_01_cover.jpg" autoplay loop muted playsinline></video></div>
+    <!-- KRONOS ANC-90 -->
+    <div class="wb-panel" id="case-kronos" data-sub="Электроника · Беспроводные наушники ANC-90 · 4 студийные сцены">
+      <div class="wb-header">
         <div>
-          <div class="mono red">ЭЛЕКТРОНИКА · OBSIDIAN 3D LUXURY · UNBOUNDED + GOLOS TEXT</div>
-          <h3 class="h2" style="font-size:34px;margin-top:6px;">KRONOS ANC-90 — беспроводные наушники</h3>
-          <p style="color:var(--ink-2);margin-top:10px;font-size:15px;">Флагманская эстетика уровня Bang &amp; Olufsen: парящие наушники с шампанским титаном, чистая асимметричная типографика без рамок, лайфстайл тишины −48 дБ, макро акустических шарниров с 1px выносками и раскладка жёсткого кейса.</p>
-          <div class="pills"><span class="pill ok">WB Safe Zones: PASS (0% коллизий)</span><span class="pill ok">Battle Feed: PASS</span><span class="pill">MP4 900×1200</span></div>
-          <div class="proof-pair">
-            <div class="proof-card" data-lb="assets/wb/kronos-anc90/qa_battle_wb.jpg" data-cap="Battle Feed KRONOS ANC-90"><img src="assets/wb/kronos-anc90/qa_battle_wb.jpg" alt="Battle"><div class="pc-cap"><span>Тест выдачи WB + Saliency</span><span class="mono red">OPEN</span></div></div>
-            <div class="proof-card" data-lb="assets/wb/kronos-anc90/showcase_3d.jpg" data-cap="3D KRONOS ANC-90"><img src="assets/wb/kronos-anc90/showcase_3d.jpg" alt="3D"><div class="pc-cap"><span>3D-витрина кейса</span><span class="mono red">OPEN</span></div></div>
-          </div>
+          <h3 class="wb-title">Kronos ANC-90 — беспроводные наушники</h3>
+          <p class="wb-desc">Крупный флагманский рендер наушников, чёткие цифры шумоподавления −48 дБ и автономности 65 ч, чистый портрет без наезда текста, макро титановых шарниров и комплектация в кейсе.</p>
         </div>
+        <button class="btn btn-outline btn-sm open-mp4" data-video="assets/video/kronos-anc90_cover.mp4" data-poster="assets/wb/kronos-anc90/slide_01_cover.jpg">Смотреть MP4-обложку</button>
       </div>
-      <div class="grid-4-sl">
-        <div class="sl-item" data-lb="assets/wb/kronos-anc90/slide_01_cover.jpg" data-cap="01 — Флагманская обложка CTR: −48 дБ, 65 ч, 40 мм титан, печать Hi-Res"><img src="assets/wb/kronos-anc90/slide_01_cover.jpg" alt="1"><div class="sl-cap"><strong>01</strong><span>Обложка CTR</span></div></div>
-        <div class="sl-item" data-lb="assets/wb/kronos-anc90/slide_02_anc_lifestyle.jpg" data-cap="02 — Лайфстайл тишины −48 дБ: ANC, прозрачность и 5 ENC микрофонов"><img src="assets/wb/kronos-anc90/slide_02_anc_lifestyle.jpg" alt="2"><div class="sl-cap"><strong>02</strong><span>ANC −48 дБ</span></div></div>
-        <div class="sl-item" data-lb="assets/wb/kronos-anc90/slide_03_acoustic_macro.jpg" data-cap="03 — Макро-архитектура: титановый драйвер 40 мм, LDAC 990, Memory Foam"><img src="assets/wb/kronos-anc90/slide_03_acoustic_macro.jpg" alt="3"><div class="sl-cap"><strong>03</strong><span>Акустика LDAC</span></div></div>
-        <div class="sl-item" data-lb="assets/wb/kronos-anc90/slide_04_travel_kit.jpg" data-cap="04 — 65 часов музыки, быстрая зарядка 10 мин = 5 ч и жёсткий кейс"><img src="assets/wb/kronos-anc90/slide_04_travel_kit.jpg" alt="4"><div class="sl-cap"><strong>04</strong><span>65 ч и кейс</span></div></div>
+      <div class="slides-grid-4">
+        <div class="slide-card" data-label="01 Обложка" data-src="assets/wb/kronos-anc90/slide_01_cover.jpg" data-cap="Обложка: крупный товар в кадре, −48 дБ ANC, 65 часов, LDAC 40 мм"><img src="assets/wb/kronos-anc90/slide_01_cover.jpg" alt="Kronos 1"><div class="slide-meta"><span>01</span><span>Обложка</span></div></div>
+        <div class="slide-card" data-label="02 Тишина" data-src="assets/wb/kronos-anc90/slide_02_anc_lifestyle.jpg" data-cap="Тишина −48 дБ в метро и полёте, режим прозрачности и 5 ENC микрофонов"><img src="assets/wb/kronos-anc90/slide_02_anc_lifestyle.jpg" alt="Kronos 2"><div class="slide-meta"><span>02</span><span>ANC −48 дБ</span></div></div>
+        <div class="slide-card" data-label="03 Акустика" data-src="assets/wb/kronos-anc90/slide_03_acoustic_macro.jpg" data-cap="Титановый драйвер 40 мм, кодек LDAC 990 кбит/с и амбушюры Memory Foam"><img src="assets/wb/kronos-anc90/slide_03_acoustic_macro.jpg" alt="Kronos 3"><div class="slide-meta"><span>03</span><span>Акустика LDAC</span></div></div>
+        <div class="slide-card" data-label="04 Комплект" data-src="assets/wb/kronos-anc90/slide_04_travel_kit.jpg" data-cap="65 часов работы, быстрая зарядка 10 мин = 5 ч и жёсткий дорожный кейс"><img src="assets/wb/kronos-anc90/slide_04_travel_kit.jpg" alt="Kronos 4"><div class="slide-meta"><span>04</span><span>65 ч и кейс</span></div></div>
       </div>
     </div>
 
-    <!-- PANEL 3: NOIR -->
-    <div class="panel" id="case-noir">
-      <div class="case-bar">
-        <div class="vid-box"><video src="assets/video/noir-botanica_cover.mp4" poster="assets/wb/noir-botanica/slide_01_cover.jpg" autoplay loop muted playsinline></video></div>
+    <!-- NOIR BOTANICA -->
+    <div class="wb-panel" id="case-noir" data-sub="Косметика · Пептидная сыворотка 30 мл · 5 студийных сцен">
+      <div class="wb-header">
         <div>
-          <div class="mono red">КОСМЕТИКА · HIGH-FASHION EDITORIAL · CORMORANT GARAMOND</div>
-          <h3 class="h2" style="font-size:34px;margin-top:6px;">NOIR BOTANICA — пептидная сыворотка 30 мл</h3>
-          <p style="color:var(--ink-2);margin-top:10px;font-size:15px;">Уровень The Act / To My Skin / Byredo: наклонный матовый флакон с живыми каплями сыворотки на бархатном эспрессо, журнальный курсив с засечками, стеклянная пипетка, травертин с гобо-тенью и матовая glass-колонка результатов за 28 дней.</p>
-          <div class="pills"><span class="pill ok">WB Safe Zones: PASS</span><span class="pill ok">Контраст 185 · Δ102</span><span class="pill">5 full-bleed сцен</span></div>
-          <div class="proof-pair">
-            <div class="proof-card" data-lb="assets/wb/noir-botanica/qa_battle_wb.jpg" data-cap="Battle Feed NOIR BOTANICA"><img src="assets/wb/noir-botanica/qa_battle_wb.jpg" alt="Battle"><div class="pc-cap"><span>Тест выдачи WB + Saliency</span><span class="mono red">OPEN</span></div></div>
-            <div class="proof-card" data-lb="assets/wb/noir-botanica/showcase_3d.jpg" data-cap="3D NOIR BOTANICA"><img src="assets/wb/noir-botanica/showcase_3d.jpg" alt="3D"><div class="pc-cap"><span>3D-витрина кейса</span><span class="mono red">OPEN</span></div></div>
-          </div>
+          <h3 class="wb-title">Noir Botanica — пептидная сыворотка 30 мл</h3>
+          <p class="wb-desc">Глянцевая обложка с живыми каплями сыворотки, макро-пипетка, формула с ниацинамидом и бакучиолом на травертине, динамика результата за 28 дней и льняная упаковка.</p>
         </div>
+        <button class="btn btn-outline btn-sm open-mp4" data-video="assets/video/noir-botanica_cover.mp4" data-poster="assets/wb/noir-botanica/slide_01_cover.jpg">Смотреть MP4-обложку</button>
       </div>
-      <div class="grid-5">
-        <div class="sl-item" data-lb="assets/wb/noir-botanica/slide_01_cover.jpg" data-cap="01 — High-Fashion обложка: капли сыворотки, −34% морщин, круглая печать 30 мл"><img src="assets/wb/noir-botanica/slide_01_cover.jpg" alt="1"><div class="sl-cap"><strong>01</strong><span>Обложка</span></div></div>
-        <div class="sl-item" data-lb="assets/wb/noir-botanica/slide_02_texture.jpg" data-cap="02 — Макро-пипетка: впитывается за 15 секунд, pH 5.5"><img src="assets/wb/noir-botanica/slide_02_texture.jpg" alt="2"><div class="sl-cap"><strong>02</strong><span>Текстура</span></div></div>
-        <div class="sl-item" data-lb="assets/wb/noir-botanica/slide_03_formula.jpg" data-cap="03 — Формула на травертине: Ниацинамид 10%, Бакучиол 1.5%, Пептиды 5×"><img src="assets/wb/noir-botanica/slide_03_formula.jpg" alt="3"><div class="sl-cap"><strong>03</strong><span>Активы</span></div></div>
-        <div class="sl-item" data-lb="assets/wb/noir-botanica/slide_04_results.jpg" data-cap="04 — Динамика за 7 / 14 / 28 дней в матовой glass-колонке"><img src="assets/wb/noir-botanica/slide_04_results.jpg" alt="4"><div class="sl-cap"><strong>04</strong><span>Эффект</span></div></div>
-        <div class="sl-item" data-lb="assets/wb/noir-botanica/slide_05_packaging.jpg" data-cap="05 — Тёмное УФ-стекло, льняной футляр, ЕАС и двойной короб WB"><img src="assets/wb/noir-botanica/slide_05_packaging.jpg" alt="5"><div class="sl-cap"><strong>05</strong><span>Футляр</span></div></div>
+      <div class="slides-grid-5">
+        <div class="slide-card" data-label="01 Обложка" data-src="assets/wb/noir-botanica/slide_01_cover.jpg" data-cap="Обложка: сыворотка для сияния кожи, пептиды 10%, ниацинамид и бакучиол"><img src="assets/wb/noir-botanica/slide_01_cover.jpg" alt="Noir 1"><div class="slide-meta"><span>01</span><span>Обложка</span></div></div>
+        <div class="slide-card" data-label="02 Текстура" data-src="assets/wb/noir-botanica/slide_02_texture.jpg" data-cap="Макро-пипетка: впитывается за 15 секунд, не скатывается под макияж"><img src="assets/wb/noir-botanica/slide_02_texture.jpg" alt="Noir 2"><div class="slide-meta"><span>02</span><span>Текстура</span></div></div>
+        <div class="slide-card" data-label="03 Формула" data-src="assets/wb/noir-botanica/slide_03_formula.jpg" data-cap="Ниацинамид 10%, Бакучиол 1.5%, Пептидный комплекс 5×"><img src="assets/wb/noir-botanica/slide_03_formula.jpg" alt="Noir 3"><div class="slide-meta"><span>03</span><span>Формула</span></div></div>
+        <div class="slide-card" data-label="04 Эффект" data-src="assets/wb/noir-botanica/slide_04_results.jpg" data-cap="Динамика обновления кожи за 7, 14 и 28 дней"><img src="assets/wb/noir-botanica/slide_04_results.jpg" alt="Noir 4"><div class="slide-meta"><span>04</span><span>Эффект</span></div></div>
+        <div class="slide-card" data-label="05 Футляр" data-src="assets/wb/noir-botanica/slide_05_packaging.jpg" data-cap="Тёмное стекло, льняной футляр, декларация ЕАС и двойной короб WB"><img src="assets/wb/noir-botanica/slide_05_packaging.jpg" alt="Noir 5"><div class="slide-meta"><span>05</span><span>Футляр</span></div></div>
       </div>
     </div>
 
-    <!-- PANEL 4: BARK & CEDAR -->
-    <div class="panel" id="case-bark">
-      <div class="case-bar">
-        <div class="vid-box"><video src="assets/video/bark-cedar_cover.mp4" poster="assets/wb/bark-cedar/slide_01_cover.jpg" autoplay loop muted playsinline></video></div>
+    <!-- BARK & CEDAR -->
+    <div class="wb-panel" id="case-bark" data-sub="Подарочный набор 4 в 1 · Кедр и Амбра · 5 студийных сцен">
+      <div class="wb-header">
         <div>
-          <div class="mono red">ПОДАРОЧНЫЙ БОКС 4 В 1 · WARM TACTILE CRAFT · OSWALD CONDENSED</div>
-          <h3 class="h2" style="font-size:34px;margin-top:6px;">BARK &amp; CEDAR — мужской набор «Кедр и Амбра»</h3>
-          <p style="color:var(--ink-2);margin-top:10px;font-size:15px;">Эстетика Aesop / Tom Ford: открытый магнитный бокс на копчёном дубе, нишевая пирамида аромата с дымкой и смолой амбры, 4 полноразмерных флакона с 1px выносками и слайд защиты доставки WB без наклеек.</p>
-          <div class="pills"><span class="pill ok">WB Safe Zones: PASS</span><span class="pill ok">Отрыв Δ111</span><span class="pill">5 full-bleed сцен</span></div>
-          <div class="proof-pair">
-            <div class="proof-card" data-lb="assets/wb/bark-cedar/qa_battle_wb.jpg" data-cap="Battle Feed BARK & CEDAR"><img src="assets/wb/bark-cedar/qa_battle_wb.jpg" alt="Battle"><div class="pc-cap"><span>Тест выдачи WB + Saliency</span><span class="mono red">OPEN</span></div></div>
-            <div class="proof-card" data-lb="assets/wb/bark-cedar/showcase_3d.jpg" data-cap="3D BARK & CEDAR"><img src="assets/wb/bark-cedar/showcase_3d.jpg" alt="3D"><div class="pc-cap"><span>3D-витрина кейса</span><span class="mono red">OPEN</span></div></div>
-          </div>
+          <h3 class="wb-title">Bark &amp; Cedar — мужской набор «Кедр и Амбра»</h3>
+          <p class="wb-desc">Открытый магнитный бокс на копчёном дубе, пирамида парфюма, 4 полноразмерных флакона с выносками, натуральные масла и защита подарка от наклеек WB.</p>
         </div>
+        <button class="btn btn-outline btn-sm open-mp4" data-video="assets/video/bark-cedar_cover.mp4" data-poster="assets/wb/bark-cedar/slide_01_cover.jpg">Смотреть MP4-обложку</button>
       </div>
-      <div class="grid-5">
-        <div class="sl-item" data-lb="assets/wb/bark-cedar/slide_01_cover.jpg" data-cap="01 — Обложка: 4 средства, 0% стикеров WB, круглая печать СРАЗУ ДАРИТЬ"><img src="assets/wb/bark-cedar/slide_01_cover.jpg" alt="1"><div class="sl-cap"><strong>01</strong><span>Обложка</span></div></div>
-        <div class="sl-item" data-lb="assets/wb/bark-cedar/slide_02_pyramid.jpg" data-cap="02 — Пирамида аромата: бергамот, сибирский кедр, тёплая амбра"><img src="assets/wb/bark-cedar/slide_02_pyramid.jpg" alt="2"><div class="sl-cap"><strong>02</strong><span>Пирамида</span></div></div>
-        <div class="sl-item" data-lb="assets/wb/bark-cedar/slide_03_lineup.jpg" data-cap="03 — 4 полноразмерных флакона с точными объёмами и 1px выносками"><img src="assets/wb/bark-cedar/slide_03_lineup.jpg" alt="3"><div class="sl-cap"><strong>03</strong><span>4 средства</span></div></div>
-        <div class="sl-item" data-lb="assets/wb/bark-cedar/slide_04_oils.jpg" data-cap="04 — Натуральные масла холодного отжима, 0% SLS и парабенов"><img src="assets/wb/bark-cedar/slide_04_oils.jpg" alt="4"><div class="sl-cap"><strong>04</strong><span>Состав</span></div></div>
-        <div class="sl-item" data-lb="assets/wb/bark-cedar/slide_05_delivery.jpg" data-cap="05 — Без наклеек WB: защитный гофрокороб + лента и открытка"><img src="assets/wb/bark-cedar/slide_05_delivery.jpg" alt="5"><div class="sl-cap"><strong>05</strong><span>Защита WB</span></div></div>
+      <div class="slides-grid-5">
+        <div class="slide-card" data-label="01 Обложка" data-src="assets/wb/bark-cedar/slide_01_cover.jpg" data-cap="Обложка: 4 средства, парфюм 50 мл, 0% стикеров WB, сразу дарить"><img src="assets/wb/bark-cedar/slide_01_cover.jpg" alt="Bark 1"><div class="slide-meta"><span>01</span><span>Обложка</span></div></div>
+        <div class="slide-card" data-label="02 Пирамида" data-src="assets/wb/bark-cedar/slide_02_pyramid.jpg" data-cap="Пирамида аромата: бергамот, сибирский кедр, тёплая амбра и ветивер"><img src="assets/wb/bark-cedar/slide_02_pyramid.jpg" alt="Bark 2"><div class="slide-meta"><span>02</span><span>Пирамида</span></div></div>
+        <div class="slide-card" data-label="03 Состав" data-src="assets/wb/bark-cedar/slide_03_lineup.jpg" data-cap="4 полноразмерных средства с точными объёмами без пробников"><img src="assets/wb/bark-cedar/slide_03_lineup.jpg" alt="Bark 3"><div class="slide-meta"><span>03</span><span>4 средства</span></div></div>
+        <div class="slide-card" data-label="04 Масла" data-src="assets/wb/bark-cedar/slide_04_oils.jpg" data-cap="Натуральные масла холодного отжима без SLS и парабенов"><img src="assets/wb/bark-cedar/slide_04_oils.jpg" alt="Bark 4"><div class="slide-meta"><span>04</span><span>Состав</span></div></div>
+        <div class="slide-card" data-label="05 Доставка" data-src="assets/wb/bark-cedar/slide_05_delivery.jpg" data-cap="Защитный гофрокороб, лента и открытка — без наклеек WB на подарке"><img src="assets/wb/bark-cedar/slide_05_delivery.jpg" alt="Bark 5"><div class="slide-meta"><span>05</span><span>Защита WB</span></div></div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- LIVE ROI CALCULATOR -->
-<section class="section" id="roi">
-  <div class="container">
-    <div class="roi-box">
-      <div>
-        <div class="mono red">02 · МАТЕМАТИКА ОКУПАЕМОСТИ ДЛЯ СЕЛЛЕРА</div>
-        <h2 class="h2" style="margin-top:10px;color:#fff;">Сколько денег сжигает слабая обложка в рекламе WB</h2>
-        <p style="color:#B9B3A8;font-size:15px;margin-top:12px;">Подставьте ваш ежемесячный бюджет на внутреннюю рекламу WB/Ozon и текущий CTR. Расчёт показывает консервативный эффект (+48% к CTR) от переупаковки обложки и видеообложки.</p>
-        <div class="roi-ctrl">
-          <div>
-            <label><span>Рекламный бюджет WB/Ozon</span><strong id="lbl-budget">200 000 ₽/мес</strong></label>
-            <input id="roi-budget" type="range" min="50000" max="1000000" step="25000" value="200000">
-          </div>
-          <div>
-            <label><span>Текущий CTR главной карточки</span><strong id="lbl-ctr">3.2%</strong></label>
-            <input id="roi-ctr" type="range" min="1.2" max="8.0" step="0.2" value="3.2">
-          </div>
-        </div>
-      </div>
-      <div class="roi-out">
-        <div class="roi-tile hi">
-          <div class="mono" style="color:#FF9C84;">ЭКОНОМИЯ РЕКЛАМНОГО БЮДЖЕТА ПРИ ТОМ ЖЕ ОБЪЁМЕ КЛИКОВ</div>
-          <div class="roi-val" id="res-save" style="margin-top:8px;">64 865 ₽/мес</div>
-          <div class="roi-lbl">Эти деньги сейчас уходят на пустые показы слабой карточки</div>
-        </div>
-        <div class="roi-tile">
-          <div class="roi-val" id="res-clicks">+13 964</div>
-          <div class="roi-lbl">Доп. кликов за тот же бюджет</div>
-        </div>
-        <div class="roi-tile">
-          <div class="roi-val" id="res-payback">23 дн.</div>
-          <div class="roi-lbl">Срок окупаемости ретейнера 50 000 ₽</div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- WEB & PRINT -->
+<!-- SECTION 2: WEB DESIGN (MULTI-SCREEN INTERACTIVE GALLERIES) -->
 <section class="section" id="web">
   <div class="container">
     <div class="sec-head">
       <div>
-        <div class="mono red">03 · ВЕБ-ДИЗАЙН, АФИШИ И ПОЛИГРАФИЯ CMYK</div>
-        <h2 class="h2" style="margin-top:8px;">Избранные коммерческие проекты</h2>
+        <h2 class="h2">Веб-дизайн и посадочные сайты</h2>
+        <p class="sec-sub">Кликните по любому проекту — откроется галерея всех экранов сайта с возможностью листать и прокручивать каждый блок.</p>
       </div>
-      <a href="../desalex-portfolio/kp-web.html" class="btn btn-line btn-sm">КП по сайтам (от 12 000 ₽)</a>
-    </div>
-    <div class="grid-3">
-      <div class="work"><div class="work-img" data-lb="assets/web/realty_macbook.jpg" data-cap="ЖК Причал — многоэкранный сайт с ипотекой"><img src="assets/web/realty_macbook.jpg" alt="ЖК Причал"></div><div class="work-in"><div class="mono">НЕДВИЖИМОСТЬ</div><h3 class="h3" style="margin-top:4px;">ЖК «Причал»</h3></div></div>
-      <div class="work"><div class="work-img" data-lb="assets/web/blackline_macbook.jpg" data-cap="BLACKLINE Detailing"><img src="assets/web/blackline_macbook.jpg" alt="BLACKLINE"></div><div class="work-in"><div class="mono">АВТОДЕТЕЙЛИНГ · ДИРЕКТ</div><h3 class="h3" style="margin-top:4px;">BLACKLINE Detailing</h3></div></div>
-      <div class="work"><div class="work-img" data-lb="assets/web/kampus_macbook.jpg" data-cap="Кампус EdTech"><img src="assets/web/kampus_macbook.jpg" alt="Кампус"></div><div class="work-in"><div class="mono">EDTECH · UI-KIT</div><h3 class="h3" style="margin-top:4px;">Кампус EdTech</h3></div></div>
-      <div class="work"><div class="work-img" data-lb="assets/print/poster_static_gods.jpg" data-cap="Static Gods Афиша"><img src="assets/print/poster_static_gods.jpg" alt="Static Gods"></div><div class="work-in"><div class="mono">АФИША · НАРУЖКА</div><h3 class="h3" style="margin-top:4px;">Static Gods Live</h3></div></div>
-      <div class="work"><div class="work-img" data-lb="assets/print/logo_monolith.jpg" data-cap="Monolith Luxury"><img src="assets/print/logo_monolith.jpg" alt="Monolith"></div><div class="work-in"><div class="mono">БРЕНДИНГ · УПАКОВКА</div><h3 class="h3" style="margin-top:4px;">Monolith Studio</h3></div></div>
-      <div class="work"><div class="work-img" data-lb="assets/print/kp_saas_pitch.jpg" data-cap="SaaS PitchDeck"><img src="assets/print/kp_saas_pitch.jpg" alt="PitchDeck"></div><div class="work-in"><div class="mono">B2B ПРЕЗЕНТАЦИИ</div><h3 class="h3" style="margin-top:4px;">SaaS AI PitchDeck</h3></div></div>
+      <a href="../desalex-portfolio/kp-web.html" class="btn btn-outline btn-sm">КП по сайтам</a>
     </div>
 
-    <!-- Cross-link to High-Ticket Real Estate & Invest Niche -->
-    <div class="niche-callout" style="margin-top:34px;">
-      <div>
-        <div class="mono" style="color:#C9A063;">НОВОЕ ПРЕМИУМ-НАПРАВЛЕНИЕ · ЧЕКИ 45 000 – 150 000 ₽</div>
-        <h3 class="h2" style="color:#F2EEE6;font-size:34px;margin-top:6px;">DesAlex Estate &amp; Invest — упаковка недвижимости, ИЖС и интерьеров</h3>
-        <p style="color:#A6B2AC;font-size:15px;margin-top:6px;">Инвест-презентации (PDF для WhatsApp), каталоги проектов домов и промо-сайты для сделок от 5 млн ₽.</p>
-      </div>
-      <a href="../desalex-estate/" class="btn btn-accent">Открыть Estate-портфолио</a>
+    <div class="web-grid">
+      <article class="web-card" data-web="prichal">
+        <div class="web-thumb"><img src="assets/web-screens/prichal/01_hero.jpg" alt="ЖК Причал"></div>
+        <div class="web-body">
+          <div>
+            <div class="web-cat">Недвижимость</div>
+            <h3 class="web-title">ЖК «Причал»</h3>
+            <p class="web-note">Подбор квартир, интерактивная шахматка, планировки, ипотечный калькулятор и форма в CRM.</p>
+          </div>
+          <span class="web-cta">5 экранов →</span>
+        </div>
+      </article>
+
+      <article class="web-card" data-web="blackline">
+        <div class="web-thumb"><img src="assets/web-screens/blackline/01_hero.jpg" alt="BLACKLINE Detailing"></div>
+        <div class="web-body">
+          <div>
+            <div class="web-cat">Автодетейлинг · Яндекс.Директ</div>
+            <h3 class="web-title">BLACKLINE Detailing</h3>
+            <p class="web-note">Посадочная под рекламу на высокий чек: зоны оклейки плёнкой и сравнение пакетов.</p>
+          </div>
+          <span class="web-cta">3 экрана →</span>
+        </div>
+      </article>
+
+      <article class="web-card" data-web="kampus">
+        <div class="web-thumb"><img src="assets/web-screens/kampus/01_hero.jpg" alt="Кампус EdTech"></div>
+        <div class="web-body">
+          <div>
+            <div class="web-cat">EdTech · UI-Kit</div>
+            <h3 class="web-title">Кампус EdTech</h3>
+            <p class="web-note">Продуктовый лендинг образовательной платформы, дизайн-система, роли и мобильный адаптив.</p>
+          </div>
+          <span class="web-cta">6 экранов →</span>
+        </div>
+      </article>
+
+      <article class="web-card" data-web="studio">
+        <div class="web-thumb"><img src="assets/web-screens/studio/01_hero.jpg" alt="Корпоративный сайт студии"></div>
+        <div class="web-body">
+          <div>
+            <div class="web-cat">Digital B2B</div>
+            <h3 class="web-title">Сайт дизайн-студии</h3>
+            <p class="web-note">Минималистичная витрина кейсов и услуг с акцентом на чистую типографику и крупную графику.</p>
+          </div>
+          <span class="web-cta">2 экрана →</span>
+        </div>
+      </article>
     </div>
   </div>
 </section>
 
-<!-- KP & CONTACTS -->
-<section class="section" id="kp" style="border-bottom:none;">
+<!-- SECTION 3: FORMATS & CONTACTS -->
+<section class="section" id="formats" style="border-bottom:none;">
   <div class="container">
     <div class="sec-head">
       <div>
-        <div class="mono red">04 · КОММЕРЧЕСКИЕ ПРЕДЛОЖЕНИЯ И КОНТАКТЫ</div>
-        <h2 class="h2" style="margin-top:8px;">Готовые форматы работы по чеку НПД / СБП</h2>
+        <h2 class="h2">Форматы работы</h2>
+        <p class="sec-sub">Официально по чеку самозанятого (НПД) или переводом по СБП. Сроки и состав работ фиксируем до старта.</p>
       </div>
     </div>
-    <div class="grid-3">
-      <div class="kp hot">
+
+    <div class="formats-grid">
+      <div class="format-card featured">
         <div>
-          <div class="mono red">СЕЛЛЕРАМ WB / OZON</div>
-          <h3 class="h3" style="margin-top:6px;">CTR-отдел на аутсорсе</h3>
-          <div class="kp-price">50 000 ₽/мес</div>
-          <div class="mono">Пилот 1 SKU + MP4 — 9 000 ₽ (48 ч)</div>
-          <ul><li>5–6 полных воронок по 8 слайдов</li><li>MP4-видеообложки + Saliency тест</li><li>Все исходники PSD + бренд-гайд</li></ul>
+          <div class="f-niche">Селлерам Wildberries и Ozon</div>
+          <h3 class="f-title">Постоянный дизайн-отдел</h3>
+          <div class="f-price">50 000 ₽/мес</div>
+          <div class="f-sub">Пилотная карточка + MP4 — 9 000 ₽ (48 ч)</div>
+          <ul class="f-list">
+            <li>5–6 полных карточек под ключ в месяц</li>
+            <li>MP4-видеообложки под WB и Ozon</li>
+            <li>Чистые исходники PSD и бренд-гайд</li>
+          </ul>
         </div>
-        <a href="../desalex-portfolio/kp-wb.html" class="btn btn-ink">Открыть КП WB/Ozon</a>
+        <a href="../desalex-portfolio/kp-wb.html" class="btn btn-primary">Открыть КП WB/Ozon</a>
       </div>
-      <div class="kp">
+
+      <div class="format-card">
         <div>
-          <div class="mono">WHITE-LABEL АГЕНТСТВАМ</div>
-          <h3 class="h3" style="margin-top:6px;">Выделенный дизайнер (NDA)</h3>
-          <div class="kp-price">50 000 ₽/мес</div>
-          <div class="mono">Опт от 4 500 ₽ / карточка · 15 000 ₽ / сайт</div>
-          <ul><li>Без моего логотипа, 100% NDA</li><li>SLA 24–48 ч для проджектов</li><li>Ваша маржа 40–100% на клиенте</li></ul>
+          <div class="f-niche">МП- и трафик-агентствам</div>
+          <h3 class="f-title">White-Label под NDA</h3>
+          <div class="f-price">от 4 500 ₽</div>
+          <div class="f-sub">Выделенный слот — 50 000 ₽/мес</div>
+          <ul class="f-list">
+            <li>Работа без моего логотипа и ссылок</li>
+            <li>Быстрые сроки 24–48 ч для проджектов</li>
+            <li>Сайты под Директ от 15 000 ₽</li>
+          </ul>
         </div>
-        <a href="../desalex-portfolio/kp-agency.html" class="btn btn-ink">Открыть White-Label КП</a>
+        <a href="../desalex-portfolio/kp-agency.html" class="btn btn-outline">Открыть White-Label КП</a>
       </div>
-      <div class="kp">
+
+      <div class="format-card">
         <div>
-          <div class="mono">ПРЯМАЯ СВЯЗЬ · БЕЗ СОЗВОНОВ</div>
-          <h3 class="h3" style="margin-top:6px;">Александр Гранаткин</h3>
-          <div class="kp-price" style="font-size:28px;margin-top:18px;">al.granatkin@gmail.com</div>
-          <ul><li>Telegram-канал с кейсами: <strong>@DesAlexWeb</strong></li><li>Behance: <strong>behance.net/564e9039</strong></li><li>Оплата СБП / перевод · Официальный чек НПД</li></ul>
+          <div class="f-niche">Малому и среднему бизнесу</div>
+          <h3 class="f-title">Сайты и лендинги под трафик</h3>
+          <div class="f-price">от 15 000 ₽</div>
+          <div class="f-sub">Срок запуска 3–5 дней</div>
+          <ul class="f-list">
+            <li>Дизайн в Figma и чистая вёрстка</li>
+            <li>Адаптив под смартфоны и квиз/формы</li>
+            <li>Передача заявок напрямую в Telegram</li>
+          </ul>
         </div>
-        <a href="mailto:al.granatkin@gmail.com?subject=Запрос%20по%20портфолио%20DesAlex%20v2" class="btn btn-accent">Написать на Email</a>
+        <a href="../desalex-portfolio/kp-web.html" class="btn btn-outline">Открыть КП по сайтам</a>
+      </div>
+    </div>
+
+    <div class="contact-bar" id="contacts">
+      <div>
+        <div class="f-niche">Прямая связь без созвонов</div>
+        <div class="contact-email">al.granatkin@gmail.com</div>
+        <div class="contact-meta">Александр Гранаткин · Telegram-канал @DesAlexWeb · Behance: behance.net/564e9039</div>
+      </div>
+      <div class="contact-links">
+        <a href="mailto:al.granatkin@gmail.com?subject=Запрос%20по%20дизайну%20(DesAlex)" class="btn btn-primary">Написать на Email</a>
+        <a href="https://t.me/DesAlexWeb" target="_blank" class="btn btn-outline">Telegram @DesAlexWeb</a>
+        <a href="../desalex-estate/" class="btn btn-outline">Ниша Недвижимость →</a>
       </div>
     </div>
   </div>
@@ -306,16 +310,38 @@
 
 <footer>
   <div class="container foot-in">
-    <div>© 2027 Александр Гранаткин · DesAlex (Swiss Editorial v2)</div>
-    <div style="display:flex;gap:20px;">
-      <a href="../desalex-portfolio/">Версия V1 (Obsidian Dark)</a>
-      <a href="../desalex-estate/">Ниша Estate &amp; Invest</a>
-      <a href="https://t.me/DesAlexWeb" target="_blank">@DesAlexWeb</a>
+    <div>© 2027 Александр Гранаткин · DesAlex</div>
+    <div class="foot-links">
+      <a href="../desalex-portfolio-v2/">Светлая версия</a>
+      <a href="../desalex-portfolio/">Тёмная версия</a>
+      <a href="../desalex-estate/">Estate &amp; Invest</a>
     </div>
   </div>
 </footer>
 
-<div class="lb" id="lb"><button class="lb-x" id="lb-x">×</button><div><img id="lb-img" src="" alt=""><div class="lb-cap" id="lb-cap"></div></div></div>
+<!-- Multi-Screen Case Modal & WB Gallery -->
+<div class="modal" id="modal" role="dialog" aria-modal="true">
+  <div class="modal-box">
+    <div class="modal-top">
+      <div>
+        <div class="modal-title" id="m-title"></div>
+        <div class="modal-sub" id="m-sub"></div>
+      </div>
+      <div class="modal-controls">
+        <button class="m-btn" id="m-prev" aria-label="Предыдущий">←</button>
+        <span class="modal-counter" id="m-counter">1 / 1</span>
+        <button class="m-btn" id="m-next" aria-label="Следующий">→</button>
+        <button class="m-btn" id="m-close" aria-label="Закрыть">×</button>
+      </div>
+    </div>
+    <div class="modal-stage" id="m-stage"></div>
+    <div class="modal-bottom">
+      <div class="modal-cap" id="m-cap"></div>
+      <div class="modal-thumbs" id="m-thumbs"></div>
+    </div>
+  </div>
+</div>
+
 <script src="app.js"></script>
 </body>
 </html>
